@@ -1,406 +1,434 @@
 
-<!-- ====================================================== -->
-<!--                 ANIMATED PROFILE HEADER                -->
-<!-- ====================================================== -->
+<!-- =====================================================
+     YUG PAREEK | GITHUB PROFILE
+     Theme: Midnight | Cyan | Violet
+====================================================== -->
 
+<!-- HERO -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5C3,50:00A6A6,100:6C63FF&height=230&section=header&text=Yug%20Pareek&fontSize=58&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=Engineer%20%7C%20Developer%20%7C%20Innovator&descSize=18&descAlignY=55" width="100%" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:07111F,45:103C50,100:34265F&height=8" />
 </p>
 
+<h1 align="center">
+  YUG PAREEK
+</h1>
+
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00E5C3&center=true&vCenter=true&width=800&height=50&lines=Electronics+%26+Communication+Engineer;Embedded+Systems+%7C+IoT+Developer;AI+%26+Deep+Learning+Enthusiast;Building+Intelligent+Drone+Systems;Turning+Ideas+Into+Real+Projects" alt="Typing Animation" />
+  ELECTRONICS ENGINEER &nbsp;·&nbsp; DEVELOPER &nbsp;·&nbsp; INNOVATOR
 </h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YugPareek&label=PROFILE+VIEWS&color=00e5c3&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/YugPareek?label=Followers&style=for-the-badge&color=6C63FF" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=900&color=36DCC2&center=true&vCenter=true&width=700&height=35&lines=Embedded+Systems+%26+IoT;Artificial+Intelligence+%26+Deep+Learning;Drone+Technology+%26+Smart+Systems;Turning+Ideas+Into+Real+Projects" />
 </p>
 
 <p align="center">
   <a href="https://github.com/YugPareek">
-    <img src="https://img.shields.io/badge/GitHub-YugPareek-0d1117?style=for-the-badge&logo=github&logoColor=00e5c3" />
+    <img src="https://img.shields.io/badge/GitHub-YugPareek-111827?style=flat-square&logo=github&logoColor=36DCC2" />
   </a>
   <a href="https://www.linkedin.com/in/yug-pareek-4657a2330">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=00e5c3" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=flat-square&logo=linkedin&logoColor=36DCC2" />
   </a>
   <a href="mailto:yugpareek055@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0d1117?style=for-the-badge&logo=gmail&logoColor=00e5c3" />
+    <img src="https://img.shields.io/badge/Email-Contact-111827?style=flat-square&logo=gmail&logoColor=36DCC2" />
   </a>
 </p>
 
----
-
-<!-- ====================================================== -->
-<!--                       ABOUT ME                         -->
-<!-- ====================================================== -->
-
-<h2 align="center">⚡ ABOUT ME</h2>
-
-<table border="0">
-<tr>
-<td width="65%" valign="middle">
-
-<h3>Hey there! I'm Yug Pareek 👋</h3>
-
-I'm an **Electronics and Communication Engineering student at VIT Bhopal**, passionate about building technology at the intersection of hardware, software and artificial intelligence.
-
-I enjoy transforming ideas into practical solutions — from intelligent drone systems and sensor-based applications to deep learning models.
-
-- 🎓 B.Tech – Electronics and Communication Engineering
-- 💻 Exploring Embedded Systems, IoT and AI/ML
-- 🚁 Built a Drone Surveillance System using YOLOv8
-- 🌦️ Developing a Deep Learning-based Micro-Climate Predictor
-- 🏭 Internship experience at Suratgarh Super Thermal Power Station
-- 🚀 Co-founded Domikart, a local food delivery startup
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YugPareek&style=flat-square&color=167D78&label=PROFILE+VIEWS" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/YugPareek?style=flat-square&color=635BBD&label=FOLLOWERS" />
+</p>
 
 <br/>
 
-**Currently interested in:**
-- Intelligent automation and smart systems
-- Machine learning and predictive analytics
-- Embedded development and connected devices
-- Software development and problem-solving
+<!-- ABOUT ME -->
 
-</td>
-
-<td width="35%" align="center" valign="middle">
-
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="270" alt="Coding animation"/>
-
-</td>
-</tr>
-</table>
-
-<h3 align="center">💡 QUICK HIGHLIGHTS</h3>
+<h2 align="center">01 &nbsp; / &nbsp; ABOUT ME</h2>
 
 <table>
 <tr>
-<td align="center" width="25%">
-<h2>🎓</h2>
-<b>VIT Bhopal</b>
+<td width="62%" valign="middle">
+
+### Hey, I'm Yug! 👋
+
+I'm an **Electronics and Communication Engineering student at VIT Bhopal**, interested in building intelligent systems by combining electronics, software and artificial intelligence.
+
+I enjoy working on practical problems and transforming ideas into functional projects.
+
 <br/>
-<sub>ECE Student</sub>
+
+**Currently focused on**
+
+- Artificial Intelligence and Deep Learning
+- Embedded Systems and Internet of Things
+- Drone Technology and Automation
+- Data Science and Software Development
+
+<br/>
+
+**A little more about me**
+
+- 🎓 B.Tech – Electronics & Communication Engineering
+- 🚁 Developed a drone surveillance project using YOLOv8
+- 🌦️ Working on deep learning-based microclimate prediction
+- 🏭 Industrial internship experience at SSTPS
+- 🚀 Co-founded a local food delivery startup
+
 </td>
-<td align="center" width="25%">
-<h2>🚁</h2>
-<b>Drone AI</b>
-<br/>
-<sub>YOLOv8 Project</sub>
-</td>
-<td align="center" width="25%">
-<h2>🌦️</h2>
-<b>Deep Learning</b>
-<br/>
-<sub>LSTM Forecasting</sub>
-</td>
-<td align="center" width="25%">
-<h2>🚀</h2>
-<b>Entrepreneurship</b>
-<br/>
-<sub>Domikart Co-Founder</sub>
+
+<td width="38%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="260" alt="Coding animation"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ENGINEERING-36DCC2?style=flat-square&labelColor=111827" />
+
+<img src="https://img.shields.io/badge/INNOVATION-9B8AFB?style=flat-square&labelColor=111827" />
+
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <i>Curiosity drives me. Innovation inspires me. Building keeps me going.</i>
-</p>
+<br/>
 
----
+<!-- TECHNOLOGY STACK -->
 
-<!-- ====================================================== -->
-<!--                 TECHNOLOGIES & TOOLS                   -->
-<!-- ====================================================== -->
-
-<h2 align="center">🛠️ TECHNOLOGIES & TOOLS</h2>
+<h2 align="center">02 &nbsp; / &nbsp; TECHNOLOGIES & TOOLS</h2>
 
 <p align="center">
-  <i>My technical toolkit for building, experimenting and innovating.</i>
+  <i>Technologies I use to design, develop and experiment.</i>
 </p>
 
 <br/>
 
-<h3 align="center">💻 Programming Languages</h3>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">01. Programming</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,c,html,css&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Embedded%20C-0d1117?style=for-the-badge&logo=c&logoColor=00E5C3" />
-  <img src="https://img.shields.io/badge/MATLAB-0d1117?style=for-the-badge&logoColor=00E5C3" />
-  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=sqlite&logoColor=00E5C3" />
+  <img src="https://img.shields.io/badge/Embedded%20C-111827?style=flat-square&logo=c&logoColor=36DCC2" />
+  <img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logo=sqlite&logoColor=36DCC2" />
+  <img src="https://img.shields.io/badge/MATLAB-111827?style=flat-square&logoColor=36DCC2" />
 </p>
 
-<br/>
+<p align="center">
+  <sub>Programming · Logic · Development</sub>
+</p>
 
-<h3 align="center">🧠 AI / ML & Data Science</h3>
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">02. AI / ML & Data</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Keras-0d1117?style=for-the-badge&logo=keras&logoColor=D00000" />
-  <img src="https://img.shields.io/badge/YOLOv8-0d1117?style=for-the-badge&logoColor=00E5C3" />
-  <img src="https://img.shields.io/badge/LSTM-0d1117?style=for-the-badge&logoColor=00E5C3" />
-  <img src="https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=150458" />
-  <img src="https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=013243" />
-  <img src="https://img.shields.io/badge/Tableau-0d1117?style=for-the-badge&logo=tableau&logoColor=E97627" />
+  <img src="https://img.shields.io/badge/Keras-111827?style=flat-square&logo=keras&logoColor=D00000" />
+  <img src="https://img.shields.io/badge/YOLOv8-111827?style=flat-square&logoColor=36DCC2" />
+  <img src="https://img.shields.io/badge/LSTM-111827?style=flat-square&logoColor=36DCC2" />
+  <img src="https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas&logoColor=150458" />
+  <img src="https://img.shields.io/badge/NumPy-111827?style=flat-square&logo=numpy&logoColor=36DCC2" />
+  <img src="https://img.shields.io/badge/Tableau-111827?style=flat-square&logo=tableau&logoColor=E97627" />
 </p>
 
-<br/>
+<p align="center">
+  <sub>Machine Learning · Prediction · Analytics</sub>
+</p>
 
-<h3 align="center">⚙️ Embedded Systems & IoT</h3>
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">03. Embedded & IoT</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=E7352C" />
-  <img src="https://img.shields.io/badge/GPS%2FGNSS-0d1117?style=for-the-badge&logoColor=00E5C3" />
-  <img src="https://img.shields.io/badge/PX4-0d1117?style=for-the-badge&logoColor=00E5C3" />
-  <img src="https://img.shields.io/badge/Gazebo-0d1117?style=for-the-badge&logoColor=00E5C3" />
+  <img src="https://img.shields.io/badge/ESP32-111827?style=flat-square&logo=espressif&logoColor=E7352C" />
+  <img src="https://img.shields.io/badge/GPS%2FGNSS-111827?style=flat-square&logoColor=36DCC2" />
+  <img src="https://img.shields.io/badge/PX4-111827?style=flat-square&logoColor=36DCC2" />
+  <img src="https://img.shields.io/badge/Gazebo-111827?style=flat-square&logoColor=36DCC2" />
 </p>
 
-<br/>
+<p align="center">
+  <sub>Microcontrollers · Sensors · Automation</sub>
+</p>
 
-<h3 align="center">🔧 Tools, Backend & Platforms</h3>
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">04. Tools & Platforms</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,fastapi,sqlite&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Google%20Colab-0d1117?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" />
+  <img src="https://img.shields.io/badge/Google%20Colab-111827?style=flat-square&logo=googlecolab&logoColor=F9AB00" />
 </p>
-
-<br/>
 
 <p align="center">
-  <b>Always Learning • Always Building • Always Improving</b>
+  <sub>Version Control · Backend · Design</sub>
 </p>
-
----
-
-<!-- ====================================================== -->
-<!--                    FEATURED PROJECTS                   -->
-<!-- ====================================================== -->
-
-<h2 align="center">🚀 FEATURED PROJECTS</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🚁 Forest Surveillance Using Drones</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/YOLOv8-Object%20Detection-00E5C3?style=flat-square" />
-  <img src="https://img.shields.io/badge/PX4-Flight%20Control-6C63FF?style=flat-square" />
-</p>
-
-- Quadcopter with RGB and thermal payload.
-- AI-powered object detection.
-- Geofencing and return-to-home failsafes.
-- 900 MHz telemetry and 4G/LTE video.
-- Detection pipeline reaches **94% mAP at 105 ms latency**.
-- Patrol capacity of 80–100 hectares/hour.
-
-**Stack:** PX4, Gazebo, YOLOv8, FLIR Thermal.
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🌦️ Micro-Climate Prediction</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Deep%20Learning-LSTM-00E5C3?style=flat-square" />
-  <img src="https://img.shields.io/badge/IoT-ESP32-6C63FF?style=flat-square" />
-</p>
-
-- IoT monitoring system for four city zones.
-- Temperature and humidity monitoring.
-- Six-hour forecasting using stacked LSTM.
-- Live dashboard with FastAPI and SQLite.
-- 54% lower error at one hour.
-- 82% lower error at six hours versus persistence baseline.
-
-**Stack:** ESP32, DHT11, TensorFlow, Keras, FastAPI.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🚗 Dynamic Speed-Controlled Car</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Arduino-Embedded-00E5C3?style=flat-square" />
-  <img src="https://img.shields.io/badge/GPS-Geofencing-6C63FF?style=flat-square" />
-</p>
-
-- GPS-based geofencing system.
-- 13 predefined geographical zones.
-- Three Green, four Red and six Yellow zones.
-- Automatic location-based speed control.
-- Emergency stop in under one second in Red Zones.
-- Yellow Zone alerts within 500 metres.
-
-**Stack:** Arduino Uno, NEO-6M GPS.
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">💡 Mood Sensitive Color Changing Lamp</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Arduino-IoT-00E5C3?style=flat-square" />
-  <img src="https://img.shields.io/badge/Sensors-Biometric-6C63FF?style=flat-square" />
-</p>
-
-- Monitors physiological signals.
-- Uses GSR and pulse sensors.
-- Detects changes in physiological responses.
-- Changes lamp colour based on interpreted emotional states.
-
-**Stack:** Arduino, GSR Sensor, Pulse Sensor.
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-<!-- ====================================================== -->
-<!--                       EXPERIENCE                       -->
-<!-- ====================================================== -->
+<!-- PROJECTS -->
 
-<h2 align="center">💼 EXPERIENCE</h2>
+<h2 align="center">03 &nbsp; / &nbsp; SELECTED PROJECTS</h2>
 
-<h3>🏭 Suratgarh Super Thermal Power Station (SSTPS)</h3>
+<p align="center">
+  <i>Some things I've designed, developed and worked on.</i>
+</p>
 
-**Intern | May 2026 – July 2026**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Worked with the Control and Instrumentation department.
-- Gained exposure to industrial instrumentation and control systems.
-- Observed control-room monitoring and plant operations.
-- Learned about boiler instrumentation, sensors and industrial safety.
+<h3>🚁 Forest Surveillance Using Drones</h3>
+
+<img src="https://img.shields.io/badge/COMPUTER%20VISION-36DCC2?style=flat-square&labelColor=111827" />
+
+AI-powered drone surveillance system combining RGB and thermal imaging for forest monitoring.
+
+**Key highlights**
+
+- YOLOv8 object detection
+- PX4 flight control and Gazebo simulation
+- Geofencing and return-to-home safety
+- 94% mAP detection performance
+- 105 ms detection latency
+
+**Stack:** PX4 · Gazebo · YOLOv8 · FLIR
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🌦️ Micro-Climate Prediction</h3>
+
+<img src="https://img.shields.io/badge/DEEP%20LEARNING-9B8AFB?style=flat-square&labelColor=111827" />
+
+IoT and deep learning-based system for monitoring and forecasting temperature and humidity across four city zones.
+
+**Key highlights**
+
+- ESP32 and DHT11 sensor integration
+- Stacked LSTM forecasting
+- Six-hour prediction horizon
+- FastAPI and SQLite dashboard
+- 82% lower six-hour error against baseline
+
+**Stack:** ESP32 · TensorFlow · Keras · FastAPI
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🚗 Dynamic Speed-Controlled Car</h3>
+
+<img src="https://img.shields.io/badge/EMBEDDED%20SYSTEMS-36DCC2?style=flat-square&labelColor=111827" />
+
+GPS-based vehicle speed-control system using geofencing and predefined geographical zones.
+
+**Key highlights**
+
+- 13 geographical zones
+- Green, Yellow and Red zone classification
+- Automatic speed restrictions
+- Emergency stop in under one second in Red Zones
+
+**Stack:** Arduino Uno · NEO-6M GPS
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>💡 Mood Sensitive Color Changing Lamp</h3>
+
+<img src="https://img.shields.io/badge/IOT%20PROJECT-9B8AFB?style=flat-square&labelColor=111827" />
+
+Sensor-based lamp designed to respond to physiological signals.
+
+**Key highlights**
+
+- GSR sensor integration
+- Pulse/BPM monitoring
+- Arduino-based processing
+- Colour changes based on interpreted emotional states
+
+**Stack:** Arduino · GSR · Pulse Sensor
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-<h3>🚀 Domikart</h3>
+<!-- EXPERIENCE -->
 
-**Co-Founder – Operations & Marketing | 2019 – 2020**
+<h2 align="center">04 &nbsp; / &nbsp; EXPERIENCE</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏭 SSTPS
+
+**Industrial Intern**
+
+<sub>May 2026 – July 2026</sub>
+
+- Control and Instrumentation department exposure.
+- Industrial sensors and instrumentation.
+- Control-room monitoring.
+- Power plant operations and safety.
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🚀 Domikart
+
+**Co-Founder · Operations & Marketing**
+
+<sub>2019 – 2020</sub>
 
 - Co-founded a local food delivery startup.
-- Managed partner onboarding and vendor coordination.
+- Partner onboarding and vendor coordination.
 - Worked with a team of four.
-- Delivered 1,000+ orders.
+- 1,000+ orders delivered.
 
----
+</td>
+</tr>
+</table>
 
-<!-- ====================================================== -->
-<!--                      CERTIFICATIONS                    -->
-<!-- ====================================================== -->
+<br/>
 
-<h2 align="center">🏆 CERTIFICATIONS</h2>
+<!-- CERTIFICATIONS -->
+
+<h2 align="center">05 &nbsp; / &nbsp; CERTIFICATIONS</h2>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### NPTEL
+
+**Internet of Things**
+
+<img src="https://img.shields.io/badge/SCORE-91%2F100-36DCC2?style=for-the-badge&labelColor=111827" />
+
+</td>
+
+<td width="50%" align="center">
+
+### Coursera
+
+**Applied Machine Learning in Python**
+
+<img src="https://img.shields.io/badge/SCORE-88%2F100-9B8AFB?style=for-the-badge&labelColor=111827" />
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- GITHUB ANALYTICS -->
+
+<h2 align="center">06 &nbsp; / &nbsp; GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NPTEL-Internet%20of%20Things-0d1117?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Score-91%2F100-00A88F?style=for-the-badge" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YugPareek&show_icons=true&hide_border=true&bg_color=0D1117&title_color=36DCC2&text_color=C9D1D9&icon_color=9B8AFB&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YugPareek&layout=compact&hide_border=true&bg_color=0D1117&title_color=36DCC2&text_color=C9D1D9" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Coursera-Applied%20Machine%20Learning-0d1117?style=for-the-badge&logo=coursera&logoColor=00e5c3" />
-  <img src="https://img.shields.io/badge/Score-88%2F100-6C63FF?style=for-the-badge" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=YugPareek&hide_border=true&background=0D1117&ring=36DCC2&fire=9B8AFB&currStreakLabel=36DCC2&sideLabels=C9D1D9&dates=888888" />
 </p>
 
----
+<br/>
 
-<!-- ====================================================== -->
-<!--                    GITHUB ACHIEVEMENTS                  -->
-<!-- ====================================================== -->
+<!-- CONTRIBUTION GRAPH -->
 
-<h2 align="center">🏅 GITHUB ACHIEVEMENTS</h2>
+<h2 align="center">07 &nbsp; / &nbsp; CONTRIBUTION ACTIVITY</h2>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YugPareek&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YugPareek&bg_color=0D1117&color=36DCC2&line=9B8AFB&point=FFFFFF&area=true&hide_border=true" width="100%" />
 </p>
 
----
+<br/>
 
-<!-- ====================================================== -->
-<!--                    GITHUB ANALYTICS                    -->
-<!-- ====================================================== -->
+<!-- TROPHIES -->
 
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+<h2 align="center">08 &nbsp; / &nbsp; ACHIEVEMENTS</h2>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YugPareek&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e5c3&icon_color=00e5c3&text_color=c9d1d9&rank_icon=github" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YugPareek&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e5c3&text_color=c9d1d9" />
+  <img src="https://github-profile-trophy.vercel.app/?username=YugPareek&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
 </p>
+
+<br/>
+
+<!-- CONTRIBUTION SNAKE -->
+
+<h2 align="center">09 &nbsp; / &nbsp; CONTRIBUTION SNAKE</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YugPareek&theme=tokyonight&hide_border=true&background=0d1117&ring=00e5c3&fire=6c63ff&currStreakLabel=00e5c3" width="80%" />
+  <img src="https://raw.githubusercontent.com/YugPareek/YugPareek/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 </p>
 
----
+<br/>
 
-<!-- ====================================================== -->
-<!--                  CONTRIBUTION ACTIVITY                 -->
-<!-- ====================================================== -->
+<!-- CONTACT -->
 
-<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
+<h2 align="center">10 &nbsp; / &nbsp; LET'S CONNECT</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YugPareek&bg_color=0d1117&color=00e5c3&line=6c63ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <b>Have an interesting idea or opportunity? Let's connect.</b>
 </p>
-
----
-
-<!-- ====================================================== -->
-<!--                  CONTRIBUTION SNAKE                    -->
-<!-- ====================================================== -->
-
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YugPareek/YugPareek/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
-</p>
-
----
-
-<!-- ====================================================== -->
-<!--                       CONNECT                          -->
-<!-- ====================================================== -->
-
-<h2 align="center">🤝 LET'S CONNECT</h2>
 
 <p align="center">
   <a href="mailto:yugpareek055@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-00e5c3?style=for-the-badge&logo=gmail&logoColor=black" />
+    <img src="https://img.shields.io/badge/EMAIL-36DCC2?style=for-the-badge&logo=gmail&logoColor=111827" />
   </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/yug-pareek-4657a2330">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-6C63FF?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-9B8AFB?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  &nbsp;
   <a href="https://github.com/YugPareek">
-    <img src="https://img.shields.io/badge/GitHub-Follow-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=36DCC2" />
   </a>
 </p>
 
-<h3 align="center">
-  <i>"Building intelligent systems at the intersection of electronics, software and AI."</i>
-</h3>
+<p align="center">
+  <i>Building intelligent systems. Exploring new possibilities. Creating impact.</i>
+</p>
 
-<!-- ====================================================== -->
-<!--                   ANIMATED FOOTER                      -->
-<!-- ====================================================== -->
+<!-- FOOTER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:00A6A6,100:00E5C3&height=130&section=footer&animation=fadeIn" width="100%" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:34265F,50:103C50,100:07111F&height=130&section=footer" />
 </p>
